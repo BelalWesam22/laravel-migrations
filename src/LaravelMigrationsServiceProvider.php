@@ -1,6 +1,6 @@
 <?php
 
-namespace MyVendor\LaravelMigrations;
+namespace Belalwesam\LaravelMigrations;
 
 use Illuminate\Support\ServiceProvider;
 
