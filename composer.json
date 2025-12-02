@@ -1,0 +1,19 @@
+{
+    "name": "belal/laravel-migrations",
+    "description": "Package that only provides migrations",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Belal\\LaravelMigrations\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Belal\\LaravelMigrations\\LaravelMigrationsServiceProvider"
+            ]
+        }
+    },
+    "require": {}
+}
